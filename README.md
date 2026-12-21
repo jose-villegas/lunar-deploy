@@ -1,4 +1,4 @@
-# Lunar Deploy
+# Bach-ata
 
 A vertical bullet-hell shooter. **Play in the browser:** https://jose-villegas.github.io/lunar-deploy/
 
