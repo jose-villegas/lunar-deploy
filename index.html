@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no">
   <title>Bach-ata</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="builds/20261222155958/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="builds/20261222193614/favicon.png">
   <style>
     html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
     /* Mobile: dragging steers the ship, so no page scroll, pinch zoom, long-press selection or callout. */
@@ -31,7 +31,7 @@
 <body>
   <div id="stage"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
   <div id="loading"><div id="loading-bar"></div></div>
-  <script src="builds/20261222155958/Build/WebGL.loader.js"></script>
+  <script src="builds/20261222193614/Build/WebGL.loader.js"></script>
   <script>
     const canvas = document.querySelector("#unity-canvas");
     const loading = document.querySelector("#loading");
@@ -42,10 +42,10 @@
     }
     document.addEventListener("contextmenu", (event) => event.preventDefault());
     createUnityInstance(canvas, {
-      dataUrl: "builds/20261222155958/Build/WebGL.data.unityweb",
-      frameworkUrl: "builds/20261222155958/Build/WebGL.framework.js.unityweb",
-      codeUrl: "builds/20261222155958/Build/WebGL.wasm.unityweb",
-      streamingAssetsUrl: "builds/20261222155958/StreamingAssets",
+      dataUrl: "builds/20261222193614/Build/WebGL.data.unityweb",
+      frameworkUrl: "builds/20261222193614/Build/WebGL.framework.js.unityweb",
+      codeUrl: "builds/20261222193614/Build/WebGL.wasm.unityweb",
+      streamingAssetsUrl: "builds/20261222193614/StreamingAssets",
       // Phones report ~3x pixel density: rendering at full density shrinks Bloom's reach and the
       // spark dither to a fraction of the screen (harsh, washed-out glow) and costs ~4x the pixels.
       // Capped, a phone renders close to a laptop, so the neon looks the same on both.
